@@ -103,6 +103,23 @@
 
 <br/>
 
+## Credits and licence
+
+The Android IGI 2 work in this repository is by Ray ([rayishere0](https://github.com/rayishere0)):
+https://github.com/rayishere0/IGI-2-Covert-Strike-Android
+
+It is based on and modifies [OpenIGI](https://github.com/OpenIGI/OpenIGI) by Shahriyar Bazaei.
+
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0); see
+[LICENSE](LICENSE). Existing third-party notices are in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+The retail game, its data, and its trademarks belong to their respective owners. They are
+not included in this repository and are not claimed by this project; you must supply your
+own legal copy of the game.
+
+<br/>
+
 ## 🏗️ Engine Architecture
 
 This project combines a minimal Java/C++ Android native host with a modular C# game engine running inside an embedded **.NET 10.0 CoreCLR** runtime.
