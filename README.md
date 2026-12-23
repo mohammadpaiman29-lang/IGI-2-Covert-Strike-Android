@@ -3,7 +3,7 @@
 <!-- HERO BANNER -->
 <img src="https://github.com/user-attachments/assets/2d0ab4f0-7633-4059-9043-d5f514aec07c" alt="I.G.I. 2: Covert Strike Cover Art" width="260" />
 
-# 🎯 I.G.I. 2: Covert Strike
+# 🎯 I.G.I. 2: Covert Strikec
 ### **Native Android Engine Port (`ARM64` · `.NET 10` · `Vulkan 1.1` · `OpenAL Soft`)**
 
 <p>
